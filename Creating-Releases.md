@@ -11,7 +11,7 @@ To push a new release to [PyPI](https://pypi.org/project/nPYc/):
 1. In the nPYc-toobox repository, merge the `develop` branch in to `master`
 2. In the `master` branch, update the version numbers in `README.md` and `setup.py`
 3. Tag this commit, naming the tag in the form 'v1.2.3', add a descriptive summary of the release in the tag body
-4. Follow the same procedure with the unittest data: Merge the `develop` branch in to `master`, tag this commit, naming the tag in the form 'v1.2.3'
+4. Follow the same procedure with the unittest data: Merge the `develop` branch in to `master`, tag this commit, making sure to tag with the same name used in the nPc-toolbox repository
 7. Push the merge and tags in in the unittest repository back to GitHub
 8. Push the merge and tags in in the nPYc-toolbox repository back to GitHub
 
